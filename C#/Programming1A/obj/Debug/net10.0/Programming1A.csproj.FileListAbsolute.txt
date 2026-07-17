@@ -1,0 +1,14 @@
+C:\Users\makge\OneDrive\Desktop\Projects\Programming 1A\C#\Programming1A\obj\Debug\net10.0\Programming1A.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\makge\OneDrive\Desktop\Projects\Programming 1A\C#\Programming1A\obj\Debug\net10.0\Programming1A.AssemblyInfoInputs.cache
+C:\Users\makge\OneDrive\Desktop\Projects\Programming 1A\C#\Programming1A\obj\Debug\net10.0\Programming1A.AssemblyInfo.cs
+C:\Users\makge\OneDrive\Desktop\Projects\Programming 1A\C#\Programming1A\obj\Debug\net10.0\Programming1A.csproj.CoreCompileInputs.cache
+C:\Users\makge\OneDrive\Desktop\Projects\Programming 1A\C#\Programming1A\bin\Debug\net10.0\Programming1A.exe
+C:\Users\makge\OneDrive\Desktop\Projects\Programming 1A\C#\Programming1A\bin\Debug\net10.0\Programming1A.deps.json
+C:\Users\makge\OneDrive\Desktop\Projects\Programming 1A\C#\Programming1A\bin\Debug\net10.0\Programming1A.runtimeconfig.json
+C:\Users\makge\OneDrive\Desktop\Projects\Programming 1A\C#\Programming1A\bin\Debug\net10.0\Programming1A.dll
+C:\Users\makge\OneDrive\Desktop\Projects\Programming 1A\C#\Programming1A\bin\Debug\net10.0\Programming1A.pdb
+C:\Users\makge\OneDrive\Desktop\Projects\Programming 1A\C#\Programming1A\obj\Debug\net10.0\Programming1A.dll
+C:\Users\makge\OneDrive\Desktop\Projects\Programming 1A\C#\Programming1A\obj\Debug\net10.0\refint\Programming1A.dll
+C:\Users\makge\OneDrive\Desktop\Projects\Programming 1A\C#\Programming1A\obj\Debug\net10.0\Programming1A.pdb
+C:\Users\makge\OneDrive\Desktop\Projects\Programming 1A\C#\Programming1A\obj\Debug\net10.0\Programming1A.genruntimeconfig.cache
+C:\Users\makge\OneDrive\Desktop\Projects\Programming 1A\C#\Programming1A\obj\Debug\net10.0\ref\Programming1A.dll
